@@ -3,8 +3,8 @@ params.outdir = 'results'
 
 //* autofill
 if ($HOSTNAME == "default"){
-	$DOCKER_IMAGE = "quay.io/viascientific/initialrun-docker:2.0"
-	$SINGULARITY_IMAGE = "quay.io/viascientific/initialrun-docker:2.0"
+	$DOCKER_IMAGE = "quay.io/ummsbiocore/initialrun-docker:2.0"
+	$SINGULARITY_IMAGE = "quay.io/ummsbiocore/initialrun-docker:2.0"
 }
 //* platform
 //* platform
